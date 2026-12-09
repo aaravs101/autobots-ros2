@@ -2,9 +2,6 @@
 
 A small ROS 2 learning workspace based on my Fall 2026 work with Georgia Tech's VIP Autonomous Systems (Autobots) team: setting up ROS 2 Jazzy and Gazebo on an Apple Silicon Mac, driving a simulated robot, and exploring LiDAR and odometry topics.
 
-## Project provenance
-
-This implementation was newly created in December 2026 with AI assistance to consolidate the topics I explored. It is not an archival upload of code written during the semester, and does not include the team's private source code. It has passed Python syntax and isolated logic checks; ROS/Gazebo integration has not yet been tested.
 
 ## Included nodes
 
